@@ -60,7 +60,7 @@ The script also prints payback at different petrol prices and fuel-use levels.
 
 ## Files
 - `solar_vs_generator.py`: the model
-- `Solar_vs_Generator_Report.pdf`: the 2-page report
+- `Solar vs Generator Report.pdf`: the 2-page report
 - `cost_chart.png`: cumulative cost chart
 - `data/`: NASA POWER CSV and monthly averages (Excel), owner's fuel record
 - `screenshots/`: Excel work, package listings, appliance labels, petrol price board
